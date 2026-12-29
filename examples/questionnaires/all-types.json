@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "experiment-001",
+  "title": "问卷示例",
+  "questions": [
+    {"id": "name", "prompt": "您的姓名？", "required": true, "kind": {"type": "text", "min_length": 1, "max_length": 80}},
+    {"id": "role", "prompt": "请选择您的身份", "required": true, "kind": {"type": "single_choice", "options": [{"id": "researcher", "label": "研究人员"}, {"id": "student", "label": "学生"}, {"id": "other", "label": "其他"}]}},
+    {"id": "tools", "prompt": "您使用过哪些工具？", "required": false, "kind": {"type": "multiple_choice", "options": [{"id": "stata", "label": "Stata"}, {"id": "r", "label": "R"}, {"id": "python", "label": "Python"}]}},
+    {"id": "consent", "prompt": "您同意参与本次实验吗？", "required": true, "kind": {"type": "boolean"}},
+    {"id": "phone", "prompt": "手机号（可选）", "required": false, "kind": {"type": "phone", "max_length": 16}},
+    {"id": "email", "prompt": "邮箱（可选）", "required": false, "kind": {"type": "email"}},
+    {"id": "date", "prompt": "请选择日期", "required": true, "kind": {"type": "date"}},
+    {"id": "satisfaction", "prompt": "您有多满意？", "required": true, "kind": {"type": "rating", "labels": [{"value": 5, "label": "非常满意"}, {"value": 1, "label": "非常不满意"}, {"value": 3, "label": "一般"}, {"value": 2, "label": "不满意"}, {"value": 4, "label": "满意"}]}}
+  ]
+}
