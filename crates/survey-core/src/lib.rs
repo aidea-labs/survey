@@ -17,3 +17,8 @@ pub use id::{OptionId, QuestionId, SurveyId};
 pub use model::{
     Choice, ChoiceSet, Question, QuestionKind, RatingScale, RatingValue, Survey, TextConstraints,
 };
+
+mod json;
+pub use json::{
+    JsonError, SCHEMA_VERSION, export_json, export_json_file, import_json, import_json_file,
+};
